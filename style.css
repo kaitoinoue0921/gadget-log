@@ -1,13 +1,13 @@
 :root{
-  --bg: #f7f8fa;
-  --surface: #ffffff;
+  --bg: #f6f3ec;
+  --surface: #f6f3ec;
   --ink: #14181f;
   --ink-soft: #4a5164;
-  --ink-faint: #8a90a3;
+  --ink-faint: #666c80;
   --line: rgba(20,24,31,0.10);
   --accent: #2a5bd7;
   --accent-soft: #eaf0ff;
-  --good: #1f8a5c;
+  --good: #1b7a51;
   --bad: #c14545;
 
   /* category colors */
@@ -289,7 +289,7 @@ table.spec th, table.spec td{
   text-align: left;
 }
 table.spec th{
-  background: #f2f3f6;
+  background: #ebe6da;
   color: var(--ink);
   width: 32%;
 }
